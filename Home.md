@@ -17,3 +17,6 @@ Pseudocode for the state of the Redux store.
 
 # [User Stories](https://github.com/c-rose-g/API-PROJECT/wiki/User-Stories)
 Example use cases for a user.
+
+# [Wireframes](https://github.com/c-rose-g/API-PROJECT/wiki/Wireframes)
+Wireframes for CRUD features.
