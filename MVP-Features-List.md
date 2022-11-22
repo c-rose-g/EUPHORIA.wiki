@@ -21,7 +21,7 @@
  * I want to update reviews I have left on previously purchased items.
  * I want to delete reviews that I have left on previously purchased items.
 
-# Feature #2: Checkout
+# Feature #2: Shopping cart
  * I want to add items into my product cart.
  * I want to see the items I placed in my product cart.
  * I want to update the quantity of the items in my product cart.
