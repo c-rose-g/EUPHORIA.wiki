@@ -646,4 +646,81 @@ Delete an existing review.
       "statusCode": 404
     }
     ```
+## SHOPPING HISTORY
+<!-- ***************************************************************************************************************** -->
+### Get the Shopping History of the Current User.
 
+Return all the bookings that the current user has made.
+
+* Require Authentication: true
+* Request
+  * Method: GET
+  * URL: api/shoppingHistory/user
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "ShoppingHistory": [
+        {
+          "id": 1,
+          "itemId": 1,
+          "Item": {
+            "id": 1,
+            "name": "Mascara",
+            "price": 123,
+            "previewPhoto": "image url"
+          },
+          "userId": 2,
+          "purchaseDate": "2021-11-19",
+          "createdAt": "2021-11-19 20:39:36",
+          "updatedAt": "2021-11-19 20:39:36"
+        }
+      ]
+    }
+    ```
+
+
+## IMAGES
+<!-- ***************************************************************************************************************** -->
+### Delete a Review Image
+
+Delete an existing image for a Review.
+
+* Require Authentication: true
+* Require proper authorization: Review must belong to the current user
+* Request
+  * Method: DELETE
+  * URL: api/review-images/:reviewImageId
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Successfully deleted",
+      "statusCode": 200
+    }
+    ```
+
+* Error response: Couldn't find a Review Image with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Review Image couldn't be found",
+      "statusCode": 404
+    }
+    ```
