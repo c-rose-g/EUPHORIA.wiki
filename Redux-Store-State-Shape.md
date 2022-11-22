@@ -1,0 +1,1 @@
+Here is the redux store state shape
