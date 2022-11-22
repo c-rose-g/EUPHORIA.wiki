@@ -15,19 +15,21 @@
 
 # Hosting on Render
 # Euphoria Features 
-Feature #1: Reviews 
+# Feature #1: Reviews 
  * I want to add reviews on items that I have purchased.
  * I want to see the reviews I have left on items I have previously purchased in the items details page.
  * I want to update reviews I have left on previously purchased items.
  * I want to delete reviews that I have left on previously purchased items.
 
-# Feature #3: Checkout
+# Feature #2: Checkout
  * I want to add items into my product cart.
  * I want to see the items I placed in my product cart.
  * I want to update the quantity of the items in my product cart.
  * I want to delete unwanted items from my product cart.
 
-# Feature #4: Hearts
+# Feature #3: Hearts
  * I want to add a heart on an item that I am interested, and save it in my hearts page.
  * I want to remove a heart from an item I was previously interested in, either from my hearts page or from the items description page.
 
+# Feature #4: Search bar
+ * I want to search for items in Euphoria through a search bar that is found at top-middle part of the page.
