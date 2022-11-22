@@ -1,2 +1,2 @@
 Database Schema
-![euphora-db-schema1](https://user-images.githubusercontent.com/97000116/203198437-3c97f751-b0aa-4c45-b437-b0d718815f7d.png)
+![drawSQL-export-2022-11-21_18_34](https://user-images.githubusercontent.com/97000116/203207047-1989976b-1ba0-41c6-84af-04e17e7700cd.png)
