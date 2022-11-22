@@ -1,0 +1,64 @@
+Here is the redux store state shape
+
+store = {
+   session:{
+      user:{
+       id, 
+       username, 
+       first_name,
+       last_name, 
+       email, 
+       profile_pic
+       product_cart: {
+        product_cart_id:[product_cart_items]
+      }
+   }
+ }
+
+Users: {
+    id, 
+    username, 
+    first_name,
+    last_name, 
+    email, 
+    profile_pic
+    product_cart: [product_cart_items]
+    current_user: [session_user_id]
+ }
+Reviews:{
+    item:{
+      id:number,
+      item_id:number,
+      user_id:number,
+      review_msg:string,
+      stars:number,
+     },
+      user:{
+        id:number,
+        first_name:string,
+        last_name:string,
+      }
+  }
+Product_cart:{
+    id:number,
+    date_purchased:DATE,
+    user:{
+      id:number,
+      first_name:string,
+      last_name:string,
+    }
+ }
+
+Items:{
+    id:number,
+    item_name:string,
+    item_price:number,
+    item_photos:[item_photo_id]
+    item_quantity:number,
+    reviews:{
+      user:[users]
+      item:[items]
+      review_msg:string,
+      stars:number
+    }
+ }
