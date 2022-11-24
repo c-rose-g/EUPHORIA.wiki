@@ -25,13 +25,25 @@ Users: {
     product_cart: [product_cart_items]
     current_user: [session_user_id]
  }
+
+Products:{
+  allProducts:{
+      id:number,
+      prod_name:string,
+      prod_description:string,
+      
+      review_msg:string,
+  
+  },
+  oneProduct:{
+  }
+}
 Reviews:{
     item:{
       id:number,
-      item_id:number,
+      prod_id:number,
       user_id:number,
       review_msg:string,
-      stars:number,
      },
       user:{
         id:number,
